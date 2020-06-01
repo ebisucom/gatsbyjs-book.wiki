@@ -2,6 +2,18 @@
 変更等があれば追加していきます。
 
 
+### P.172 PWA対応
+［2020年6月1日追加］
+
+Lighthouse 6 では、PWAの要件として「Maskable icon（マスカブルアイコン）」が求められるようになっています。  
+詳しくは下記にまとめましたので、参考にしてください。
+
+>  Lighthouse 6 で追加されたPWAの要件にGatsbyJSで対応する  
+> https://ebisu.com/note/lighthouse-6-pwa/
+
+修正済みのプロジェクト： https://github.com/ebisucom/essentials/commit/bc0bae1c0c2554453c10c30d97ed2b8d67635d19
+
+
 ### P.38　スターターのindex.js 他
 ［2020年5月25日追加］
 
