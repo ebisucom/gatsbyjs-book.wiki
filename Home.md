@@ -2,6 +2,19 @@
 変更等があれば追加していきます。
 
 
+### Lighthouse 6 によるパフォーマンスの測定
+［2020年6月3日追加］
+
+Lighthouse 6 にはGoogle の「Web Vitals」という新しい指標が導入されており、パフォーマンススコアに影響します。  
+詳しくは下記にまとめましたので、参考にしてください。
+
+> GatsbyJSのパフォーマンスを
+> Lighthouse 6（Web Vitals）に合わせて最適化する  
+> https://ebisu.com/note/lighthouse-6-performance/
+
+修正済みのプロジェクト： https://github.com/ebisucom/essentials/commit/e70d58df3e362237f1b8202d3a4e1aba4d7bf3f7
+
+
 ### P.172 PWA対応
 ［2020年6月1日追加］
 
