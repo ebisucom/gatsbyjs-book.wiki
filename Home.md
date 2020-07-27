@@ -2,6 +2,17 @@
 変更等があれば追加していきます。
 
 
+### GatsbyJSでのクエリデータの扱い 
+［2020年7月27日追加］
+
+GatsbyJSでのクエリデータの扱いについて記事を書きましたので、参考にしてください。
+
+>GatsbyJSでのクエリデータの扱い（静的生成後の記事一覧のランダム表示）  
+>https://ebisu.com/note/gatsbyjs-querydata/
+
+ランダム表示の「おすすめ記事」を追加したプロジェクト： https://github.com/ebisucom/essentials/commit/954c3cb8a0091d4db388c17937c76f543bea8bd2
+
+
 ### Lighthouse 6 によるパフォーマンスの測定
 ［2020年6月3日追加］
 
