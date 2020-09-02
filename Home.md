@@ -5,6 +5,10 @@
 ［2020年9月1日追加］
 
 プラグイン（gatsby-source-microcms）のアップデートに伴い、「microCMS対応ガイド」をver.1.1に更新しました。  
+詳しくは下記の記事を参考にしてください。
+
+>プラグインのアップデートに伴う「microCMS対応ガイド」の更新  
+>https://ebisu.com/note/microcms-guide-update/
 
 
 ### GatsbyJSでのクエリデータの扱い 
