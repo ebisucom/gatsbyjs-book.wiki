@@ -1,6 +1,22 @@
 『Webサイト高速化のための 静的サイトジェネレーター活用入門』のサポートwiki です。  
 変更等があれば追加していきます。
 
+### gatsby newについて
+［2020年12月9日追加］
+
+gatsby v2.28からgatsby new のコマンドがインタラクティブなものへと更新され、スターターの選択ができなくなりました。  
+プロジェクトの作成にはP.35のコマンド
+
+~~~
+gatsby new mysite https://github.com/gatsbyjs/gatsby-starter-hello-world
+~~~
+
+を使用してください。詳しくは下記の記事を参考にしてください。
+
+>gatsby newの更新  
+>https://ebisu.com/note/gatsby-new/
+
+
 ### 「microCMS対応ガイド」を更新（ver.1.1）
 ［2020年9月1日追加］
 
