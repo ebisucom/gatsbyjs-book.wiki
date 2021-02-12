@@ -1,6 +1,12 @@
 『Webサイト高速化のための 静的サイトジェネレーター活用入門』のサポートwiki です。  
 変更等があれば追加していきます。
 
+### 「gatsby-source-contentful v4 & new Gatsby image plugin 対応ガイド」を追加
+［2021年2月12日］
+
+「gatsby-source-contentful v4」と「new Gatsby image plugin」に対応する方法をまとめたPDFと、対応させたプロジェクトデータを追加しました。
+
+
 ### gatsby newについて
 ［2020年12月9日追加］
 
