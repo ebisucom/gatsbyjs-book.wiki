@@ -20,7 +20,7 @@
 
 ### ▼ 特典PDF「microCMS対応ガイド（Gatsby v4対応版）」
 - PDF：microCMS-gatsby-v4.pdf
-- プロジェクトフォルダ：mysite-part2-gatsby-v4/
+- プロジェクトフォルダ：mysite-microcms-gatsby-v4/
 
 
 #### PDFの主な更新内容
